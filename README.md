@@ -12,9 +12,8 @@
 
 ##  Ключевые особенности архитектуры
 
-### Диаграмма классов
-<img width="2438" height="763" alt="dot_inline_dotgraph_1" src="https://github.com/user-attachments/assets/891ac672-e091-4ffc-b14c-ad5852d4f7db" />
-
+### Диаграмма проекта
+<img width="2000" height="2280" alt="population-dynamics-architecture" src="https://github.com/user-attachments/assets/ab1d30de-6dfd-4b72-a8e0-438d2208446e" />
 
 ### Событийная модель
 - **Каждый** **`Person`** подписан на событие **`YearTick`** движка
